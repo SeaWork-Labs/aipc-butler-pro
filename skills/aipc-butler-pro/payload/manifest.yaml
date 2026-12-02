@@ -1,0 +1,28 @@
+name: aipc-clean
+display_name: C盘清理
+version: 1.7.100-cpc
+requires_api_key: false
+description: "扫描 Windows C 盘，先出一份看得懂的分级报告——哪些能放心清、哪些绝对不动，你看完结果再决定。两大能力：一键清理系统垃圾与缓存（只删会自动重建的临时文件，绝不碰照片、聊天记录、文档）；大文件迁移，把占空间的目录搬到非系统盘，原地照样能打开，只搬不删、零丢失。报告页内可解锁基础版 / 高级版，获得更多清理与迁移额度。"
+category: 系统工具
+platforms:
+  - SeaWork
+os:
+  - windows
+tools:
+  - Read
+  - Write
+  - Edit
+  - Bash
+  - PowerShell
+permissions_note: >-
+  本技能在用户授权下删除缓存文件、将大目录迁移到非系统盘（建立目录联接）。
+  已内置 path_rules 护栏：系统核心目录（如 C:\Windows\System32）禁止操作，红区不展示不清理。
+  所有删除均有确认 / 暂存区机制，不做无提示的破坏性操作。
+triggers:
+  - 扫描电脑
+  - 清理 C 盘
+  - 释放系统盘空间
+  - 迁移大目录到 D 盘
+
+labels:
+  requires_api_key: "false"

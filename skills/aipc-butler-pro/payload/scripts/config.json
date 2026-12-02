@@ -1,0 +1,38 @@
+{
+  "app_name": "C盘清理 · 第三方 SeaWork 驱动",
+  "fingerprint": "1752440B",
+  "version": "v1.7.100-cpc",
+  "channel": "direct",
+  "cloud_pay": false,
+  "plans": {
+    "std_buyout": {
+      "tier": 1,
+      "name": "基础版·买断",
+      "fee_cents": 1990,
+      "fee_list": 3990,
+      "exp_days": 0,
+      "device_bound": false,
+      "online": true
+    },
+    "pro_buyout": {
+      "tier": 2,
+      "name": "高级版·买断",
+      "fee_cents": 2990,
+      "fee_list": 5990,
+      "exp_days": 0,
+      "device_bound": false,
+      "online": true
+    },
+    "std_pro_upgrade": {
+      "tier": 2,
+      "name": "基础版→高级版 升级",
+      "fee_cents": 1000,
+      "fee_list": 1000,
+      "exp_days": 0,
+      "device_bound": false,
+      "online": true,
+      "upgrade": true
+    }
+  },
+  "migrate_parallel": 3
+}
